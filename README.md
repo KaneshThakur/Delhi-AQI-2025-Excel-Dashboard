@@ -22,7 +22,7 @@ territory.
 
 ## Data Quality Note
 A small number of readings show AQI values above the official 500 cap 
-(max observed: 1000) — flagged here rather than silently smoothed over, 
+(max observed: 1000) - flagged here rather than silently smoothed over, 
 likely due to uncapped raw calculation rather than a true reading.
 
 ## Dashboard Features
