@@ -8,13 +8,13 @@ by Ajit Kumar (Kaggle, CC BY-NC-SA 4.0).
 ![Dashboard Overview](aqi-dashboard-overview.png)
 
 ## Key Finding
-Winter air quality in Delhi is more than **2x worse than Monsoon season** — 
+Winter air quality in Delhi is more than **2x worse than in the Monsoon season** -
 average AQI of 274 (Winter) vs 115 (Monsoon). Post-Monsoon (242) is nearly 
 as bad as Winter, meaning roughly half the year sits in "Poor" or worse 
 territory.
 
 ## Other Insights
-- 10,456 station-hours recorded "Severe" AQI — the worst official category
+- 10,456 station-hours recorded "Severe" AQI - the worst official category
 - Pusa, Mundka, and Wazirpur are the most frequently Severe-rated stations
 - AQI Category breakdown: Moderate (46,458 hrs), Poor (29,224), Satisfactory 
   (27,021), Very Poor (13,115), Severe (10,456), Good (8,242)
