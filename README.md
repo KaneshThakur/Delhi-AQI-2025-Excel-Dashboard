@@ -31,4 +31,4 @@ likely due to uncapped raw calculation rather than a true reading.
 - Full raw dataset (134,516 rows) included in this repo
 
 ## Tools
-Microsoft Excel — PivotTables, PivotCharts, Slicers
+Microsoft Excel - PivotTables, PivotCharts, Slicers
